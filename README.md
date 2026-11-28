@@ -7,8 +7,8 @@
 使用支持 Agent Skills 的安装器时，可先列出仓库技能，再安装单项：
 
 ```bash
-npx skills add yesheng-oss/skillhub-skills --list
-npx skills add yesheng-oss/skillhub-skills --skill coupler-ecom-analytics
+npx skills add yesheng-oss/skill-collection. --list
+npx skills add yesheng-oss/skill-collection. --skill coupler-ecom-analytics
 ```
 
 SkillHub 可通过仓库链接导入后选择单项 Skill。部分上游技能预期 Coupler、QuickBooks、Xero、Wilson 或其他连接器；没有相应连接器时，需要改用用户提供的文件并调整执行方式。
